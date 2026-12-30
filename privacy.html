@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Photo Recap Studio</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    :root {
+      --bg: #0e0f12;
+      --card: #16181d;
+      --border: #2a2e37;
+      --text: #f4f5f7;
+      --muted: #98a0ad;
+      --accent: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    a { color: var(--accent); }
+    .back {
+      display: inline-block;
+      margin-bottom: 24px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    h2 { margin: 28px 0 8px; font-size: 18px; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 28px; }
+    code {
+      background: #1e2128;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">← Photo Recap Studio</a>
+    <h1>Privacy Policy — Photo Recap Studio</h1>
+    <div class="meta">Last updated: December 30, 2026</div>
+
+    <p>
+      Photo Recap Studio respects your privacy. This policy explains how the application handles
+      your data, including when you choose to connect your Google Drive account.
+    </p>
+
+    <h2>1. Local-First Processing</h2>
+    <ul>
+      <li>All photo scanning, EXIF extraction, deduplication, color/composition analytics, and poster/story rendering happen <strong>100% locally on your device</strong>.</li>
+      <li>Original photos and folders are opened strictly in <strong>read-only mode</strong>. The application never modifies, deletes, or uploads your photos to any developer server.</li>
+    </ul>
+
+    <h2>2. Google Drive Access (<code>drive.readonly</code>)</h2>
+    <p>If you choose to connect Google Drive, Photo Recap Studio requests only the minimum read-only permission:</p>
+    <p><code>https://www.googleapis.com/auth/drive.readonly</code></p>
+    <p>This access is used solely to:</p>
+    <ol>
+      <li>List folders you explicitly browse and select inside the app.</li>
+      <li>Read image metadata (<code>imageMediaMetadata</code>) and temporary thumbnails strictly into local RAM to compute your yearly analytics and posters.</li>
+    </ol>
+    <p>The app <strong>cannot</strong> create, edit, share, or delete any files on your Google Drive.</p>
+
+    <h2>3. Data Storage</h2>
+    <ul>
+      <li>OAuth tokens (<code>gdrive_tokens.json</code>), the local analytics database (<code>recap.db</code>), and finalist previews (<code>thumb_cache/</code>) are stored exclusively on your own device inside the local <code>.data/</code> (or Android app data) directory.</li>
+      <li>No analytics, telemetry, tracking cookies, or personal data are sent to the developer or any third-party servers.</li>
+    </ul>
+
+    <h2>4. Google API Services User Data Policy</h2>
+    <p>
+      Photo Recap Studio's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+      including the Limited Use requirements.
+    </p>
+
+    <h2>5. Revoking Access &amp; Deleting Data</h2>
+    <ul>
+      <li>Disconnect Google Drive anytime inside the app (deletes <code>.data/gdrive_tokens.json</code>).</li>
+      <li>Revoke access in your Google Account: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>Delete all local data by removing the <code>.data/</code> directory (or clearing app storage on Android).</li>
+    </ul>
+
+    <h2>6. Contact</h2>
+    <p>
+      Questions? Open an issue at
+      <a href="https://github.com/yzcrazytrain/photo-recap-studio/issues">github.com/yzcrazytrain/photo-recap-studio/issues</a>.
+    </p>
+
+    <hr />
+
+    <h1>Политика конфиденциальности — Photo Recap Studio</h1>
+    <div class="meta">Обновлено: 30 декабря 2026 г.</div>
+    <ul>
+      <li>Вся обработка фотографий, анализ EXIF, дедупликация и генерация Stories/Bento-постеров выполняются <strong>полностью локально на вашем устройстве</strong>.</li>
+      <li>Исходные фотографии открываются только на <strong>чтение</strong>. Приложение не изменяет, не удаляет и не загружает снимки на серверы разработчика.</li>
+      <li>При подключении Google Диска запрашивается только разрешение <code>https://www.googleapis.com/auth/drive.readonly</code> (только чтение выбранных папок, метаданных и миниатюр в RAM).</li>
+      <li>Токены OAuth и база <code>recap.db</code> хранятся исключительно на вашем устройстве. Отключить доступ можно в приложении или в <a href="https://myaccount.google.com/permissions">настройках аккаунта Google</a>.</li>
+    </ul>
+  </div>
+</body>
+</html>
